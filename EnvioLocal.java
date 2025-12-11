@@ -10,8 +10,7 @@ public class EnvioLocal extends Envio {
     @Override
     public String obtenerDetalles(){
         
-
-        return obtenerDetalles() + distanciaKm;
+        return super.obtenerDetalles() + distanciaKm;
     }
 
     public double getcostoTotal(){

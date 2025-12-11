@@ -9,14 +9,14 @@ public class EnvioInternacional extends Envio{
 
     @Override
      public double getcostoTotal(){
-        return getcostoTotal() + impuestoAduana;
+        return getCostoBase() + impuestoAduana;
     }
 
     @Override
     public String obtenerDetalles(){
         
 
-        return obtenerDetalles() + impuestoAduana;
+        return super.obtenerDetalles() + impuestoAduana;
 
     }
     
